@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 270" width="1000" height="270">
+  <title>Don't look at me — techstay's shy cat on Mars</title>
+  <defs>
+    <linearGradient id="sky" x2=".9" y2="1">
+      <stop stop-color="#11132e"/><stop offset=".6" stop-color="#36295d"/><stop offset="1" stop-color="#f18789"/>
+    </linearGradient>
+    <linearGradient id="moon" x2=".2" y2="1">
+      <stop stop-color="#ffe6ac"/><stop offset="1" stop-color="#fa7992"/>
+    </linearGradient>
+    <clipPath id="edge"><rect width="1000" height="270" rx="22"/></clipPath>
+    <path id="star" d="M0-9 2-2 9 0 2 2 0 9-2 2-9 0-2-2Z" fill="#ffe8ba"/>
+    <g id="key" stroke="#201a40" stroke-width="3">
+      <rect width="34" height="32" y="5" rx="7" fill="#7766ad"/>
+      <rect width="34" height="26" rx="7"/><path d="M10 8h10" stroke="white" opacity=".65" stroke-linecap="round"/>
+    </g>
+    <g id="row" fill="#c5bbfa">
+      <use href="#key"/><use href="#key" x="36"/><use href="#key" x="72"/>
+      <use href="#key" x="108"/><use href="#key" x="144"/><use href="#key" x="180"/>
+      <use href="#key" x="216"/><use href="#key" x="252" fill="#ff9b98"/>
+    </g>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1000" height="270" fill="url(#sky)"/>
+    <circle cx="885" cy="108" r="99" fill="#ffc68b" opacity=".09"/>
+    <circle cx="885" cy="108" r="81" fill="url(#moon)"/>
+    <path d="M797 77h113m-56 50h140m-112 11h82" stroke="#ffcdab" stroke-width="5" opacity=".6"/>
+    <path fill="#a55680" d="M400 270 640 138 739 164 783 150 815 155 934 99 953 106 1000 88V270"/>
+    <path fill="#623f78" d="M320 270 500 225 623 163 711 201 839 184 911 149 945 158 1000 134V270"/>
+    <path fill="#30244f" d="M0 235 178 246 397 231 507 236 624 202 856 225 1000 173V270H0Z"/>
+    <path fill="#171630" d="M0 254 490 246 573 229 874 231 1000 217V270H0Z"/>
+    <g fill="#d9ceff">
+      <circle cx="25" cy="93" r="2"/><circle cx="332" cy="26" r="2"/><circle cx="442" cy="70" r="2"/>
+      <circle cx="540" cy="124" r="3"/><circle cx="579" cy="34" r="2"/><circle cx="676" cy="22" r="2"/>
+      <circle cx="774" cy="42" r="2"/><circle cx="966" cy="20" r="2"/><circle cx="391" cy="194" r="2"/>
+    </g>
+    <use href="#star" x="501" y="49"/><use href="#star" x="596" y="157"/>
+    <use href="#star" x="790" y="75"/><use href="#star" x="966" y="58"/>
+    <g font-family="Consolas, monospace" font-weight="bold">
+      <circle cx="61" cy="57" r="6" fill="#77f1d6"/>
+      <text x="80" y="63" font-size="18" letter-spacing="3" fill="#bcb2ec">TECHSTAY  /  MARS</text>
+      <text x="49" y="150" font-size="55" letter-spacing="-2" fill="#fff4e5">Don't look at me<tspan fill="#fd9d9e">_</tspan></text>
+      <text x="56" y="204" font-size="25" fill="#86f3dc">&gt; nya~ nya~ nya~</text>
+    </g>
+    <g stroke="#211a3e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M819 197Q938 209 923 166Q916 148 898 161" fill="none" stroke-width="27"/>
+      <path d="M819 197Q938 209 923 166Q916 148 898 161" fill="none" stroke="#fff3dc" stroke-width="16"/>
+      <path fill="#fff3dc" d="M675 188Q690 98 781 125Q859 130 867 195Z"/>
+      <path fill="#fff3dc" d="M638 113 648 42Q651 34 659 41L696 72Q718 67 742 73L780 39Q787 34 788 46L796 121Q809 171 721 174Q619 176 638 113Z"/>
+      <path fill="#ffaaa7" stroke="none" d="m653 91 4-34 24 23zm103-10 22-23 4 35z"/>
+      <path d="M675 108l19 8-19 8m0 7 19-7M759 108l-19 8 19 8m0 7-19-7" fill="none" stroke-width="4"/>
+      <ellipse cx="717" cy="132" rx="10" ry="12" fill="#ffaba9" stroke-width="4"/>
+      <path stroke="#ffaba9" stroke-width="8" d="M664 136h12m80 0h12"/>
+      <path d="M642 113Q647 25 717 25T795 113" fill="none" stroke-width="12"/>
+      <path d="M642 113Q647 25 717 25T795 113" fill="none" stroke="#9b91e8" stroke-width="5"/>
+      <rect x="620" y="99" width="30" height="49" rx="13" fill="#86f3dc"/>
+      <rect x="784" y="99" width="30" height="49" rx="13" fill="#86f3dc"/>
+    </g>
+    <g transform="translate(589 177) skewX(-12)">
+      <rect x="-10" y="-9" width="307" height="81" rx="13" fill="#38305f" stroke="#191630" stroke-width="6"/>
+      <use href="#row"/><use href="#row" y="29"/>
+      <use href="#key" y="29" fill="#86f3dc"/>
+      <rect x="72" y="29" width="142" height="26" rx="7" fill="#ffe4be" stroke="#211a3e" stroke-width="3"/>
+    </g>
+    <g fill="#fff3dc" stroke="#211a3e" stroke-width="5" stroke-linecap="round">
+      <path d="M653 170q-17 23 7 23h21q19-3 4-21m68 0q-15 22 6 22h20q22-3 5-24"/>
+    </g>
+  </g>
+</svg>
